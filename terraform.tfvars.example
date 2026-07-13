@@ -1,0 +1,9 @@
+aws_profile = "your-aws-profile"
+aws_region  = "ap-northeast-2"
+
+project_name = "aws-linux-ops-phase2"
+
+key_name   = "your-key-pair-name"
+my_ip_cidr = "your-public-ip/32"
+
+alert_email = "your-email@example.com"

@@ -1,0 +1,11 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+tfplan*
+crash.log
+crash.*.log
+*.pem
+*.key
+.env
+.DS_Store
